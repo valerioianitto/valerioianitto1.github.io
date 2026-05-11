@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valerio Ianitto | Formatore Soft Skills & Comunicazione Aziendale</title>
+    <meta name="description" content="Specialista in comunicazione efficace, gestione conflitti e team building. 15+ anni di esperienza. Formazione aziendale online e in presence.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .header-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .profile-image {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            margin-bottom: 30px;
+            border: 4px solid white;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.95;
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 14px;
+            opacity: 0.85;
+            margin-bottom: 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            border: 2px solid #ff6b35;
+        }
+
+        .cta-button:hover {
+            background: white;
+            color: #ff6b35;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .cta-button-secondary {
+            display: inline-block;
+            background: transparent;
+            color: white;
+            padding: 14px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            border: 2px solid white;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button-secondary:hover {
+            background: white;
+            color: #1e3c72;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 20px;
+            background: white;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #1e3c72;
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: #f5f5f5;
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 4px solid #ff6b35;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .service-card h3 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .about {
+            background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+            padding: 60px 20px;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            text-align: left;
+            font-size: 28px;
+            margin: 0 0 20px 0;
+        }
+
+        .about-content ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .about-content li {
+            padding: 10px 0;
+            color: #666;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .about-content li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #ff6b35;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: #ff6b35;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .testimonials {
+            background: white;
+            padding: 60px 20px;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+            border-top: 4px solid #ff6b35;
+        }
+
+        .testimonial-text {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            color: #1e3c72;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .offer-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .offer-section h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .offer-section p {
+            font-size: 16px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .webinar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .webinar-card {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .webinar-card h3 {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .webinar-card p {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        .contact-section {
+            background: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+        .contact-card {
+            padding: 25px;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        .contact-card h3 {
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+
+        .contact-card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .contact-card a {
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 13px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #ff6b35;
+            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+        }
+
+        form {
+            max-width: 500px;
+            margin: 30px auto;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .cta-button, .cta-button-secondary {
+                width: 100%;
+                text-align: center;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-content h2 {
+                text-align: center;
+            }
+
+            .profile-image {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAB+AH4DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWm5ygnJ2eoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlbaWmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5/ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD/2Q==" alt="Valerio Ianitto" class="profile-image">
+        <h1>Valerio Ianitto</h1>
+        <p>Formatore Soft Skills | Specialista Comunicazione Aziendale</p>
+        <p class="tagline">15+ anni di esperienza | 1000+ professionisti formati | Livorno</p>
+        <div class="cta-buttons">
+            <a href="#contact" class="cta-button">Contattami</a>
+            <a href="#webinar" class="cta-button-secondary">Scopri i Webinar</a>
+        </div>
+    </div>
+</header>
+
+<section class="container">
+    <h2>Cosa Faccio</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>📢 Comunicazione Efficace</h3>
+            <p>Formazione pratica su ascolto attivo, feedback costruttivo e dialogo efficace. Migliora il clima aziendale e riduci i conflitti.</p>
+        </div>
+        <div class="service-card">
+            <h3>🤝 Gestione Conflitti</h3>
+            <p>Strategie concrete per mediare conflitti aziendali, gestire situazioni difficili e trasformare tensioni in opportunità di crescita.</p>
+        </div>
+        <div class="service-card">
+            <h3>👥 Team Building</h3>
+            <p>Programmi di coesione per team: dalla costruzione di fiducia al miglioramento della collaborazione e della produttività.</p>
+        </div>
+        <div class="service-card">
+            <h3>🧠 Intelligenza Emotiva</h3>
+            <p>Sviluppa autoconsapevolezza, empatia e competenze relazionali. Competenze critiche per leader e manager moderni.</p>
+        </div>
+        <div class="service-card">
+            <h3>💼 Formazione Aziendale</h3>
+            <p>Programmi su misura per PMI, startup e grandi aziende. In presence, online o blended. Risultati misurabili.</p>
+        </div>
+        <div class="service-card">
+            <h3>🎥 Webinar e Corsi Online</h3>
+            <p>Formazione scalabile: webinar dal vivo, corsi asincroni e membership con contenuti sempre aggiornati.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <div class="container">
+        <div class="about-content">
+            <div>
+                <h2>Chi Sono</h2>
+                <p>Sono formatore aziendale specializzato in soft skills con 15 anni di esperienza. Ho lavorato con aziende di tutte le dimensioni, dalle startup alle multinazionali, sempre con un focus su risultati concreti e misurabili.</p>
+                <p style="margin-top: 15px;">La mia passione è trasformare la comunicazione aziendale: da strumento trascurato a leva strategica di successo.</p>
+            </div>
+            <div>
+                <h3 style="color: #1e3c72; margin-bottom: 20px;">Formazioni Completate</h3>
+                <ul>
+                    <li>Laurea Magistrale in Filosofia (Psicologia Generale) - Università di Pisa, 110/lode</li>
+                    <li>Master Discipline Storico-Filosofiche, 110/110</li>
+                    <li>Counselor e Mediatore Familiare (Regione Toscana)</li>
+                    <li>Musicoterapeuta certificato</li>
+                    <li>Specialista gestione conflitti e mediazione</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">Anni di esperienza</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Professionisti formati</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Aziende clienti</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Soddisfazione clienti</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials container">
+    <h2>Testimonianze</h2>
+    <div class="testimonial-grid">
+        <div class="testimonial-card">
+            <div class="testimonial-text">"Valerio ha trasformato il modo in cui comunichiamo nel nostro team. Risultati visibili già dopo il primo mese."</div>
+            <div class="testimonial-author">- Manager HR, PMI Toscana</div>
+        </div>
+        <div class="testimonial-card">
+            <div class="testimonial-text">"Formazione pratica, senza teoria noiosa. I contenuti sono subito applicabili nel nostro contesto aziendale."</div>
+            <div class="testimonial-author">- CEO, Startup digitale</div>
+        </div>
+        <div class="testimonial-card">
+            <div class="testimonial-text">"Professionale, puntuale, attento ai bisogni reali. Ha risolto conflitti che duravano da mesi."</div>
+            <div class="testimonial-author">- Direttore Operations, Azienda manifattura</div>
+        </div>
+    </div>
+</section>
+
+<section class="offer-section" id="webinar">
+    <div class="container">
+        <h2>Webinar e Corsi Online</h2>
+        <p>Formazione su demanda, sempre aggiornata e 100% pratica</p>
+        <div class="webinar-grid">
+            <div class="webinar-card">
+                <h3>Comunicazione Difficile 🎯</h3>
+                <p>90 minuti | €49 a partecipante | Online Live</p>
+            </div>
+            <div class="webinar-card">
+                <h3>Conflitti Costruttivi 🤝</h3>
+                <p>120 minuti | €59 a partecipante | Interattivo</p>
+            </div>
+            <div class="webinar-card">
+                <h3>IA per Leader 🤖</h3>
+                <p>90 minuti | €49 a partecipante | Nuovo!</p>
+            </div>
+            <div class="webinar-card">
+                <h3>Corsi Online Asincroni 📚</h3>
+                <p>Auto-paced | €79-149 | Accesso lifetime</p>
+            </div>
+        </div>
+        <a href="#contact" class="cta-button" style="margin-top: 30px;">Chiedi Info sui Webinar</a>
+    </div>
+</section>
+
+<section class="contact-section" id="contact">
+    <div class="container">
+        <h2>Contattami</h2>
+        <p style="color: #666; margin-bottom: 30px;">Partiamo da una conversazione: raccontami le tue esigenze, troverò la soluzione migliore per la tua azienda.</p>
+
+        <form action="https://formspree.io/f/mvgoejeb" method="POST">
+            <div class="form-group">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="name" placeholder="Il tuo nome" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="La tua email" required>
+            </div>
+            <div class="form-group">
+                <label for="azienda">Azienda</label>
+                <input type="text" id="azienda" name="azienda" placeholder="Nome azienda (opzionale)">
+            </div>
+            <div class="form-group">
+                <label for="message">Messaggio</label>
+                <textarea id="message" name="message" placeholder="Raccontami brevemente le tue esigenze..." required></textarea>
+            </div>
+            <button type="submit" class="cta-button" style="width: 100%; border: none; cursor: pointer; padding: 14px;">Invia Messaggio</button>
+        </form>
+
+        <div class="contact-info">
+            <div class="contact-card">
+                <h3>📧 Email</h3>
+                <p><a href="mailto:valerio.ianitto@gmail.com">valerio.ianitto@gmail.com</a></p>
+            </div>
+            <div class="contact-card">
+                <h3>📱 Telefono</h3>
+                <p><a href="tel:+393402640689">+39 340 264 0689</a></p>
+            </div>
+            <div class="contact-card">
+                <h3>💼 LinkedIn</h3>
+                <p><a href="https://linkedin.com/in/valerio-ianitto" target="_blank">Valerio Ianitto</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Valerio Ianitto | Formatore Soft Skills & Comunicazione Aziendale | P.I. inserire PI</p>
+</footer>
+
+</body>
+</html>
